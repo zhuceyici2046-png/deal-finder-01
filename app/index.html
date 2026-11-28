@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026, every price checked</title>
+<meta name="description" content="16 real Black Friday and Cyber Monday deals, each price read by hand on Nov 28, 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">Black Friday 2026 &middot; checked Saturday, Nov 28</p>
+    <h1>DealHound</h1>
+    <p class="tagline">Every price below was read by hand — on the store&rsquo;s own page, or in a
+    named deals source — and every &ldquo;usual price&rdquo; is the store&rsquo;s own.
+    Nothing here is invented. If a cut is small, the verdict says so.</p>
+    <dl class="stats" id="stats">
+      <div><dt>Deals checked</dt><dd id="stat-count">&ndash;</dd></div>
+      <div><dt>Stores</dt><dd id="stat-stores">&ndash;</dd></div>
+      <div><dt>Average cut</dt><dd id="stat-avg">&ndash;</dd></div>
+      <div><dt>Total you could save</dt><dd id="stat-saved">&ndash;</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main id="main">
+  <section class="controls" aria-label="Find a deal">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product or a store&hellip;" autocomplete="off">
+    </label>
+    <div class="chip-row" id="categories" role="group" aria-label="Category"></div>
+    <div class="select-row">
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Discount
+        <select id="discount">
+          <option value="0">Any discount</option>
+          <option value="40">40% off or more</option>
+          <option value="25">25% off or more</option>
+          <option value="10">10% off or more</option>
+          <option value="-1">Under 10% (routine sales)</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="saved">Most dollars saved</option>
+          <option value="price-asc">Lowest price first</option>
+          <option value="price-desc">Highest price first</option>
+        </select>
+      </label>
+      <label class="strong-only">
+        <input type="checkbox" id="strong-only"> Strong deals only
+      </label>
+    </div>
+  </section>
+
+  <p class="result-line" id="result-line" aria-live="polite"></p>
+
+  <section class="deal-grid" id="deal-grid" aria-label="Deals"></section>
+
+  <section class="detail" id="detail" hidden></section>
+
+  <section class="method" aria-label="How these deals were checked">
+    <h2>How a deal earns its verdict</h2>
+    <ul>
+      <li><strong>Strong deal</strong> — a deep cut (usually 40% or more off the store&rsquo;s own usual price), worth acting on before it ends.</li>
+      <li><strong>Good deal</strong> — a solid saving at a fair price.</li>
+      <li><strong>Modest deal</strong> — real, but a small cut. Buy it if you already wanted it.</li>
+      <li><strong>Routine sale</strong> — on sale, but barely. Only worth it if you need it now.</li>
+    </ul>
+    <p>Usual prices are the store&rsquo;s own list or comparable value, never a number
+    made up for this page. Where a reference price looks inflated, the deal&rsquo;s
+    note says so. Prices were read on Nov 28, 2026; they can change or sell out,
+    so confirm on the store&rsquo;s page before you buy. Sale windows: Best Buy
+    doorbusters end Nov 28, Walmart and Target end Nov 29, Amazon runs through Nov 30.</p>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p>DealHound is an independent roundup, not a store. Store names belong to their
+  owners; links go to the product at that store. No prices were supplied by any store.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
